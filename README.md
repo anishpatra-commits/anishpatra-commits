@@ -23,9 +23,11 @@
 
 | Project | Description | Tech Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[Project 1 Name](#)** | *Short 1-line summary (e.g., algorithmic backtesting engine or ML pipeline)* | `Python` `NumPy` `Pandas` | 🚧 Coming soon |
-| **[Project 2 Name](#)** | *Short 1-line summary (e.g., quantitative research notebook or pricing model)* | `Python` `PyTorch` `FastAPI` | 🚧 Coming soon |
-| **[Project 3 Name](#)** | *Short 1-line summary (e.g., full-stack software engineering project)* | `C++` `PostgreSQL` `Docker` | 🚧 Coming soon |
+| **[QUANTLAB](https://github.com/anishpatra-commits/QUANTLAB)** | Institutional-style quantitative strategy research and causal backtesting engine. | `Python` `Streamlit` `Plotly` | ✅ Public |
+| **[project-jennifer](https://github.com/anishpatra-commits/project-jennifer)** | Local-first autonomous AI desktop companion with Hybrid RAG (Qdrant Dense + BM25), browser/WhatsApp/Gmail automation, voice control, PII redaction, and Gemini-to-Ollama failover. | `Python` `FastAPI` `LangGraph` `Qdrant` `Ollama` | ✅ Public |
+| **[YOUTH-SOCIAL](https://github.com/anishpatra-commits/YOUTH-SOCIAL)** | Privacy-first social learning studio for teens (14–17) featuring Gemini grounded quizzes, 90s Voice Defense, SHA-256 SVG Proof Crests, 365-day Proof Streaks, and a Parent/School OTP Trust Hub. | `TypeScript` `React` `Firebase` `Gemini API` | ✅ Public |
+| **[railsmart](https://github.com/anishpatra-commits/railsmart)** | Native Android railway reservation system with live quota tracking, multi-passenger berth allocation, Room SQLite persistence, and dual-mode Gemini AI trip assistance. | `Kotlin` `Jetpack Compose` `Room` `Gemini API` | ✅ Public |
+| **[anish-portfolio](https://github.com/anishpatra-commits/anish-portfolio)** | Personal developer portfolio website. | `TypeScript` `CSS` `Vercel` | 🌐 [Live](https://anish-portfolio-inky.vercel.app) |
 
 ---
 
